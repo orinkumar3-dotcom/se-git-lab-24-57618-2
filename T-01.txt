@@ -1,0 +1,4 @@
+- As a: Data Analyst
+- I want to: Login to the system
+- So that: I can securely access analytical features.
+- Acceptance criteria: After successful login, the Data Analyst dashboard is displayed.
