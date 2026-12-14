@@ -1,0 +1,5 @@
+View the analytical dashboard
+- As a: Data Analyst
+- I want to: View the analytical dashboard
+- So that: I can understand employee performance data easily.
+- Acceptance criteria: The dashboard displays charts, statistics and performance indicators.
